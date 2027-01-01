@@ -1,21 +1,40 @@
-MIT License
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Efrain (digdast)
+Copyright (c) 2026–2027 Efrain Rivas / ERTechLab. All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software and its associated source code, documentation, build scripts,
+icons, branding assets, and compiled binaries (collectively, the "Software")
+are proprietary and confidential.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. No Grant of Rights
+   No license or right is granted to copy, fork, mirror, redistribute, publish,
+   sublicense, sell, lease, rent, or create derivative works of the Software,
+   in whole or in part, for commercial or non-commercial purposes, without the
+   prior written permission of Efrain Rivas / ERTechLab.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Authorized Collaborators
+   Where access to this repository is restricted, invited collaborators are
+   authorized solely to view, test, and submit contributions to this official
+   repository while their access remains active. Upon removal of access,
+   collaborators must cease using and delete any local copies of the source
+   code unless otherwise agreed in writing.
+
+3. Contributions
+   By submitting a pull request, patch, or other contribution to this
+   repository, you agree that Efrain Rivas / ERTechLab receives a perpetual,
+   irrevocable, worldwide, royalty-free, transferable license to use, modify,
+   distribute, and sublicense your contribution as part of the Software.
+
+4. Trademarks & Branding
+   "ERTech", "ERTechLab", and all associated project names, logos, and marks
+   are the exclusive property of Efrain Rivas / ERTechLab and may not be used
+   without prior written consent.
+
+5. No Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, IN CONNECTION WITH THE SOFTWARE.
+
+For licensing inquiries or written permission, contact: admin@ertechlab.com
